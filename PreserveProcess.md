@@ -13,14 +13,14 @@ public static List<ProcessInfo> GetWindowedProcesses()
 public static List<String> RetrieveProcessNames()
 ```
 현 순간의 프로세스 이름들을 반환. FreezeProcesses와 같은 스코프에서 이용할 것을 추천.
-### FreezeProcesses
+### FreezeProcesses : __DEPRECATED__
 ```
-public static void FreezeProcesses() : __DEPRECATED__
+public static void FreezeProcesses()
 ```
 현 순간의 프로세스들을 호출한 파일명을 보존. RecallProcesses 호출전에 항상 먼저 호출 할 것.
-### RecallProcesses
+### RecallProcesses : __DEPRECATED, MAY REPURPOSE__
 ```
-public static void RecallProcesses() : __DEPRECATED, MAY REPURPOSE__
+public static void RecallProcesses()
 ```
 FreezeProcesses가 보존 해 두었던 프로세스를 다시 호출.
 ### 통합 용례
